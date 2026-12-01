@@ -8,6 +8,7 @@
     "build": "tsc -b && vite build && node scripts/spa-fallback.mjs",
     "lint": "oxlint",
     "preview": "vite preview",
+    "sync:briefs": "node scripts/rebuild-briefs-index.mjs",
     "deploy:pages": "npm run build && npx --yes gh-pages@6 -d dist -b gh-pages"
   },
   "dependencies": {
