@@ -27,3 +27,7 @@ npm run preview -- --host 127.0.0.1 --port 4173
 
 - Corpus: `public/briefs/daily-brief-YYYY-MM-DD.md`
 - Index: `public/briefs/index.json`
+
+## Publish
+
+Confirm in the Cursor Publish dialog for this agent chat. Prefer **team** visibility.
