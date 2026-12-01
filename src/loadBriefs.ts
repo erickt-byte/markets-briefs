@@ -1,7 +1,14 @@
 import type { BriefIndex, BriefMeta } from './types'
 
+function briefUrl(path: string): string {
+  const base = import.meta.env.BASE_URL.endsWith('/')
+    ? import.meta.env.BASE_URL
+    : `${import.meta.env.BASE_URL}/`
+  return `${base}${path.replace(/^\//, '')}`
+}
+
 export async function loadBriefIndex(): Promise<BriefMeta[]> {
-  const res = await fetch('/briefs/index.json')
+  const res = await fetch(briefUrl('briefs/index.json'))
   if (!res.ok) {
     throw new Error(`Failed to load brief index (${res.status})`)
   }
@@ -10,7 +17,7 @@ export async function loadBriefIndex(): Promise<BriefMeta[]> {
 }
 
 export async function loadBriefMarkdown(file: string): Promise<string> {
-  const res = await fetch(`/briefs/${file}`)
+  const res = await fetch(briefUrl(`briefs/${file}`))
   if (!res.ok) {
     throw new Error(`Failed to load brief ${file} (${res.status})`)
   }
