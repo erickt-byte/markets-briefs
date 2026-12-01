@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-01",
+  "timezone": "Europe/Luxembourg",
+  "asOf": "2026-12-01T12:00:00+01:00",
+  "items": [
+    {
+      "id": "ev-hicp",
+      "kind": "catalyst",
+      "title": "Euro area flash HICP (Nov)",
+      "claim": "Eurostat flash HICP printed 3.7% y/y (from 4.0%); core 2.4% (from 2.6%).",
+      "figure": "3.7%",
+      "figures": ["3.7%", "2.4%", "4.0%", "2.6%"],
+      "when": "2026-12-01 11:00 CET",
+      "asOf": "2026-12-01",
+      "status": "out",
+      "whyItMatters": "First clear monthly deceleration after October’s multi-year high; still above ECB 2% target.",
+      "sourceIds": ["eurostat"],
+      "url": "https://ec.europa.eu/eurostat"
+    },
+    {
+      "id": "ev-ism",
+      "kind": "catalyst",
+      "title": "US ISM Manufacturing (Nov)",
+      "claim": "US ISM Manufacturing scheduled 16:00 CET; consensus guide ~55.0 (prior 55.5).",
+      "figure": "55.0",
+      "figures": ["55.0", "55.5"],
+      "when": "2026-12-01 16:00 CET",
+      "asOf": "2026-12-01",
+      "status": "scheduled",
+      "whyItMatters": "Growth still expanding; Prices Paid is the inflation tell into the Fed week.",
+      "sourceIds": ["ism"]
+    },
+    {
+      "id": "ev-jolts",
+      "kind": "catalyst",
+      "title": "US JOLTS job openings (Oct)",
+      "claim": "JOLTS openings consensus ~7.43–7.45m (prior 7.523m), due 16:00 CET.",
+      "figure": "7.45m",
+      "figures": ["7.45m", "7.523m"],
+      "when": "2026-12-01 16:00 CET",
+      "status": "scheduled",
+      "whyItMatters": "Labor demand softener (or not) ahead of Friday NFP.",
+      "sourceIds": ["bls"]
+    },
+    {
+      "id": "ev-fomc",
+      "kind": "catalyst",
+      "title": "FOMC decision (9 Dec)",
+      "claim": "FOMC decision Wednesday 9 Dec; hike effectively fully priced in futures wraps cited in the brief.",
+      "when": "2026-12-09 ~20:00 CET",
+      "status": "scheduled",
+      "whyItMatters": "Policy meeting with SEPs / press conference; near-term rate path anchor.",
+      "sourceIds": ["federal-reserve"]
+    },
+    {
+      "id": "ev-hormuz",
+      "kind": "risk",
+      "title": "Strait of Hormuz tanker / mine reports",
+      "claim": "Oil firmer on fresh Strait of Hormuz tanker/mine reports even as supply-side chatter points to eventual surplus.",
+      "severity": "high",
+      "summary": "Geopolitical disruption risk in a key oil transit chokepoint; treat headlines as unconfirmed operational detail unless official.",
+      "asOf": "2026-12-01",
+      "sourceIds": ["reuters"]
+    },
+    {
+      "id": "ev-export-controls",
+      "kind": "risk",
+      "title": "Advanced chip export-control / China compliance probe",
+      "claim": "Nvidia-related congressional focus on advanced chips allegedly appearing in China and broader export-control / overseas cloud compliance.",
+      "severity": "medium",
+      "summary": "Policy and compliance overhang for AI semis; legislative measures discussed as negotiating / not yet law where marked as such in the brief.",
+      "sourceIds": ["reuters"]
+    },
+    {
+      "id": "ev-theme-ai",
+      "kind": "theme",
+      "title": "AI / semis policy and infra week",
+      "claim": "AI names stabilizing into Nvidia GTC and congressional appearances; AWS re:Invent also in focus for Trainium / AI infra commentary.",
+      "summary": "Multi-day equity narrative around AI infrastructure, export controls, and mega-cap semis.",
+      "figure": "3.7%",
+      "figures": ["3.7%"],
+      "sourceIds": ["reuters", "stooq"]
+    },
+    {
+      "id": "ev-theme-disinflation",
+      "kind": "theme",
+      "title": "Euro area disinflation vs still-restrictive policy",
+      "claim": "Flash HICP 3.7% y/y soft vs consensus band; full release due 17 Dec same day as ECB decision.",
+      "summary": "Softening euro inflation prints into a still above-target regime and December ECB meeting.",
+      "figure": "3.7%",
+      "figures": ["3.7%", "2.4%"],
+      "sourceIds": ["eurostat", "ecb"]
+    }
+  ]
+}

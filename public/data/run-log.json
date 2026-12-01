@@ -1,0 +1,152 @@
+{
+  "lastRun": {
+    "startedAt": "2026-12-01T15:13:40.346Z",
+    "finishedAt": "2026-12-01T15:13:44.244Z",
+    "timezone": "Europe/Luxembourg",
+    "date": "2026-12-01",
+    "status": "success",
+    "dueAgents": [
+      "brief",
+      "catalysts",
+      "risks"
+    ],
+    "skippedAgents": [
+      "themes"
+    ],
+    "steps": [
+      {
+        "id": "fetch:markets",
+        "status": "ok",
+        "detail": "> node scripts/fetch-markets.mjs |  | Wrote 6 instrument(s) to public/market.json (asOf 2026-12-01T16:13:40+01:00)"
+      },
+      {
+        "id": "fetch:sources",
+        "status": "ok",
+        "detail": "Verification notes: | - Could not verify reuters (https://www.reuters.com): HTTP 401"
+      },
+      {
+        "id": "agent:brief",
+        "status": "ok",
+        "detail": "- /agent/repos/markets-briefs/sources.json | Hard rules: only supplied evidence; never invent figures/dates/URLs; unconfirmed or omit; no personalized recommendations; no numeric risk scores. | Validated /agent/repos/markets-briefs/public/briefs/daily-brief-2026-12-01.md"
+      },
+      {
+        "id": "agent:catalysts",
+        "status": "ok",
+        "detail": "Hard rules: only supplied evidence; never invent figures/dates/URLs; unconfirmed or omit; no personalized recommendations; no numeric risk scores. | Wrote /agent/repos/markets-briefs/public/catalysts.json (4 item(s)) | Validated /agent/repos/markets-briefs/public/catalysts.json (updatedAt 2026-12-01T16:13:43+01:00)"
+      },
+      {
+        "id": "agent:risks",
+        "status": "ok",
+        "detail": "Hard rules: only supplied evidence; never invent figures/dates/URLs; unconfirmed or omit; no personalized recommendations; no numeric risk scores. | Wrote /agent/repos/markets-briefs/public/risks.json (2 item(s)) | Validated /agent/repos/markets-briefs/public/risks.json (updatedAt 2026-12-01T16:13:43+01:00)"
+      },
+      {
+        "id": "agent:themes",
+        "status": "skipped",
+        "detail": "Not due on tue; previous output retained"
+      },
+      {
+        "id": "check:consistency",
+        "status": "ok",
+        "detail": "> node scripts/check-consistency.mjs |  | check:consistency ok"
+      },
+      {
+        "id": "check:brief",
+        "status": "ok",
+        "detail": "> node scripts/check-brief.mjs |  | check:brief ok for 2026-12-01"
+      },
+      {
+        "id": "check:data",
+        "status": "ok",
+        "detail": "> node scripts/check-data.mjs |  | check:data ok"
+      },
+      {
+        "id": "sync:briefs",
+        "status": "ok",
+        "detail": " | Wrote 1 brief(s) to public/briefs/index.json | - 2026-12-01: daily-brief-2026-12-01.md"
+      },
+      {
+        "id": "commit+push",
+        "status": "skipped",
+        "detail": "Pass --commit for the single orchestrator commit/push"
+      }
+    ],
+    "failures": [],
+    "commitSha": null
+  },
+  "history": [
+    {
+      "startedAt": "2026-12-01T15:13:24.269Z",
+      "finishedAt": "2026-12-01T15:13:27.582Z",
+      "timezone": "Europe/Luxembourg",
+      "date": "2026-12-01",
+      "status": "success",
+      "dueAgents": [
+        "brief",
+        "catalysts",
+        "risks"
+      ],
+      "skippedAgents": [
+        "themes"
+      ],
+      "steps": [
+        {
+          "id": "fetch:markets",
+          "status": "ok",
+          "detail": "> node scripts/fetch-markets.mjs |  | Wrote 6 instrument(s) to public/market.json (asOf 2026-12-01T16:13:24+1:00)"
+        },
+        {
+          "id": "fetch:sources",
+          "status": "ok",
+          "detail": "Verification notes: | - Could not verify reuters (https://www.reuters.com): HTTP 401"
+        },
+        {
+          "id": "agent:brief",
+          "status": "ok",
+          "detail": "- /agent/repos/markets-briefs/sources.json | Hard rules: only supplied evidence; never invent figures/dates/URLs; unconfirmed or omit; no personalized recommendations; no numeric risk scores. | Validated /agent/repos/markets-briefs/public/briefs/daily-brief-2026-12-01.md"
+        },
+        {
+          "id": "agent:catalysts",
+          "status": "ok",
+          "detail": "Hard rules: only supplied evidence; never invent figures/dates/URLs; unconfirmed or omit; no personalized recommendations; no numeric risk scores. | Wrote /agent/repos/markets-briefs/public/catalysts.json (4 item(s)) | Validated /agent/repos/markets-briefs/public/catalysts.json (updatedAt 2026-12-01T16:13:27+1:00)"
+        },
+        {
+          "id": "agent:risks",
+          "status": "ok",
+          "detail": "Hard rules: only supplied evidence; never invent figures/dates/URLs; unconfirmed or omit; no personalized recommendations; no numeric risk scores. | Wrote /agent/repos/markets-briefs/public/risks.json (2 item(s)) | Validated /agent/repos/markets-briefs/public/risks.json (updatedAt 2026-12-01T16:13:27+1:00)"
+        },
+        {
+          "id": "agent:themes",
+          "status": "skipped",
+          "detail": "Not due on tue; previous output retained"
+        },
+        {
+          "id": "check:consistency",
+          "status": "ok",
+          "detail": "> node scripts/check-consistency.mjs |  | check:consistency ok"
+        },
+        {
+          "id": "check:brief",
+          "status": "ok",
+          "detail": "WARN: Brief body does not mention date 2026-12-01"
+        },
+        {
+          "id": "check:data",
+          "status": "ok",
+          "detail": "> node scripts/check-data.mjs |  | check:data ok"
+        },
+        {
+          "id": "sync:briefs",
+          "status": "ok",
+          "detail": " | Wrote 1 brief(s) to public/briefs/index.json | - 2026-12-01: daily-brief-2026-12-01.md"
+        },
+        {
+          "id": "commit+push",
+          "status": "skipped",
+          "detail": "Pass --commit for the single orchestrator commit/push"
+        }
+      ],
+      "failures": [],
+      "commitSha": null
+    }
+  ]
+}

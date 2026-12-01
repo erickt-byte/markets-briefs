@@ -1,0 +1,74 @@
+{
+  "asOf": "2026-12-01T16:13:40+01:00",
+  "timezone": "Europe/Luxembourg",
+  "source": "yahoo-chart",
+  "instruments": [
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "yahoo": "^GSPC",
+      "last": 7368.07,
+      "changePct": 0.318,
+      "currency": "USD",
+      "sessionAsOf": "2026-12-01T15:13:39.000Z",
+      "source": "yahoo-chart",
+      "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC"
+    },
+    {
+      "symbol": "COMP",
+      "name": "Nasdaq Composite",
+      "yahoo": "^IXIC",
+      "last": 24592.44,
+      "changePct": 0.463,
+      "currency": "USD",
+      "sessionAsOf": "2026-12-01T15:13:36.000Z",
+      "source": "yahoo-chart",
+      "sourceUrl": "https://finance.yahoo.com/quote/%5EIXIC"
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones",
+      "yahoo": "^DJI",
+      "last": 50802.12,
+      "changePct": -0.043,
+      "currency": "USD",
+      "sessionAsOf": "2026-12-01T15:13:39.000Z",
+      "source": "yahoo-chart",
+      "sourceUrl": "https://finance.yahoo.com/quote/%5EDJI"
+    },
+    {
+      "symbol": "VIX",
+      "name": "VIX",
+      "yahoo": "^VIX",
+      "last": 20.17,
+      "changePct": -8.151,
+      "currency": "USD",
+      "sessionAsOf": "2026-12-01T14:58:31.000Z",
+      "source": "yahoo-chart",
+      "sourceUrl": "https://finance.yahoo.com/quote/%5EVIX"
+    },
+    {
+      "symbol": "EURUSD",
+      "name": "EUR/USD",
+      "yahoo": "EURUSD=X",
+      "last": 1.0862,
+      "changePct": -0.228,
+      "currency": "USD",
+      "sessionAsOf": "2026-12-01T15:13:00.000Z",
+      "source": "yahoo-chart",
+      "sourceUrl": "https://finance.yahoo.com/quote/EURUSD%3DX"
+    },
+    {
+      "symbol": "CL",
+      "name": "WTI crude (front)",
+      "yahoo": "CL=F",
+      "last": 86.55,
+      "changePct": 5.036,
+      "currency": "USD",
+      "sessionAsOf": "2026-12-01T15:03:34.000Z",
+      "source": "yahoo-chart",
+      "sourceUrl": "https://finance.yahoo.com/quote/CL%3DF"
+    }
+  ],
+  "fetchNotes": []
+}

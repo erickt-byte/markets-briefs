@@ -1,0 +1,29 @@
+{
+  "timezone": "Europe/Luxembourg",
+  "agents": {
+    "brief": {
+      "cadence": "weekdays",
+      "days": ["mon", "tue", "wed", "thu", "fri"],
+      "output": "public/briefs/daily-brief-YYYY-MM-DD.md",
+      "spec": "agents/brief.md"
+    },
+    "catalysts": {
+      "cadence": "weekdays",
+      "days": ["mon", "tue", "wed", "thu", "fri"],
+      "output": "public/catalysts.json",
+      "spec": "agents/catalysts.md"
+    },
+    "risks": {
+      "cadence": "weekdays",
+      "days": ["mon", "tue", "wed", "thu", "fri"],
+      "output": "public/risks.json",
+      "spec": "agents/risks.md"
+    },
+    "themes": {
+      "cadence": "mon-thu",
+      "days": ["mon", "thu"],
+      "output": "public/themes.json",
+      "spec": "agents/themes.md"
+    }
+  }
+}

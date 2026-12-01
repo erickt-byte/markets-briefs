@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-01",
+  "updatedAt": "2026-12-01T16:13:44+01:00",
+  "timezone": "Europe/Luxembourg",
+  "items": [
+    {
+      "id": "theme-ev-theme-ai",
+      "title": "AI / semis policy and infra week",
+      "summary": "Multi-day equity narrative around AI infrastructure, export controls, and mega-cap semis.",
+      "evidenceIds": [
+        "ev-theme-ai"
+      ],
+      "sourceIds": [
+        "reuters",
+        "stooq"
+      ],
+      "figures": [
+        "3.7%",
+        "3.7%"
+      ]
+    },
+    {
+      "id": "theme-ev-theme-disinflation",
+      "title": "Euro area disinflation vs still-restrictive policy",
+      "summary": "Softening euro inflation prints into a still above-target regime and December ECB meeting.",
+      "evidenceIds": [
+        "ev-theme-disinflation"
+      ],
+      "sourceIds": [
+        "eurostat",
+        "ecb"
+      ],
+      "figures": [
+        "3.7%",
+        "3.7%",
+        "2.4%"
+      ]
+    }
+  ],
+  "unverifiedNotes": []
+}

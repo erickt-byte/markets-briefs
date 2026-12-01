@@ -1,0 +1,79 @@
+{
+  "updatedAt": "2026-12-01T16:13:43+01:00",
+  "timezone": "Europe/Luxembourg",
+  "sources": [
+    {
+      "id": "eurostat",
+      "name": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat",
+      "type": "official",
+      "lastCheckedAt": "2026-12-01T16:13:41+01:00",
+      "reachable": true,
+      "httpStatus": 200,
+      "checkError": null
+    },
+    {
+      "id": "ecb",
+      "name": "European Central Bank",
+      "url": "https://www.ecb.europa.eu",
+      "type": "official",
+      "lastCheckedAt": "2026-12-01T16:13:42+01:00",
+      "reachable": true,
+      "httpStatus": 200,
+      "checkError": null
+    },
+    {
+      "id": "federal-reserve",
+      "name": "Board of Governors of the Federal Reserve System",
+      "url": "https://www.federalreserve.gov",
+      "type": "official",
+      "lastCheckedAt": "2026-12-01T16:13:42+01:00",
+      "reachable": true,
+      "httpStatus": 200,
+      "checkError": null
+    },
+    {
+      "id": "bls",
+      "name": "U.S. Bureau of Labor Statistics",
+      "url": "https://www.bls.gov",
+      "type": "official",
+      "lastCheckedAt": "2026-12-01T16:13:42+01:00",
+      "reachable": true,
+      "httpStatus": 200,
+      "checkError": null
+    },
+    {
+      "id": "ism",
+      "name": "Institute for Supply Management",
+      "url": "https://www.ismworld.org",
+      "type": "official",
+      "lastCheckedAt": "2026-12-01T16:13:43+01:00",
+      "reachable": true,
+      "httpStatus": 200,
+      "checkError": null
+    },
+    {
+      "id": "stooq",
+      "name": "Stooq",
+      "url": "https://stooq.com",
+      "type": "market-data",
+      "lastCheckedAt": "2026-12-01T16:13:43+01:00",
+      "reachable": true,
+      "httpStatus": 403,
+      "checkError": null
+    },
+    {
+      "id": "reuters",
+      "name": "Reuters",
+      "url": "https://www.reuters.com",
+      "type": "news",
+      "lastCheckedAt": "2026-12-01T16:13:43+01:00",
+      "reachable": false,
+      "httpStatus": 401,
+      "checkError": null
+    }
+  ],
+  "unverifiedNotes": [
+    "Could not verify reuters (https://www.reuters.com): HTTP 401"
+  ]
+}

@@ -9,6 +9,16 @@
     "lint": "oxlint",
     "preview": "vite preview",
     "sync:briefs": "node scripts/rebuild-briefs-index.mjs",
+    "fetch:markets": "node scripts/fetch-markets.mjs",
+    "fetch:sources": "node scripts/fetch-sources.mjs",
+    "agent:brief": "node scripts/run-agent.mjs brief",
+    "agent:catalysts": "node scripts/run-agent.mjs catalysts",
+    "agent:risks": "node scripts/run-agent.mjs risks",
+    "agent:themes": "node scripts/run-agent.mjs themes",
+    "check:consistency": "node scripts/check-consistency.mjs",
+    "check:brief": "node scripts/check-brief.mjs",
+    "check:data": "node scripts/check-data.mjs",
+    "orchestrate": "node scripts/orchestrate.mjs",
     "deploy:pages": "npm run build && npx --yes gh-pages@6 -d dist -b gh-pages"
   },
   "dependencies": {

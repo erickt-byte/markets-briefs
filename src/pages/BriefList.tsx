@@ -34,6 +34,12 @@ export function BriefList() {
         </p>
       </header>
 
+      <p className="status-link-row">
+        <Link className="status-link" to="/status">
+          Last run status →
+        </Link>
+      </p>
+
       <section className="brief-section" aria-labelledby="briefs-heading">
         <h2 id="briefs-heading" className="section-title">
           Latest briefs

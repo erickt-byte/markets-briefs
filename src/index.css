@@ -291,6 +291,182 @@ a {
   }
 }
 
+.status-link-row {
+  margin: 1.25rem 0 0;
+  animation: rise 750ms ease-out 60ms both;
+}
+
+.status-link {
+  color: var(--accent);
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+
+.status-link:hover {
+  text-decoration: underline;
+}
+
+.page-status {
+  animation: rise 550ms ease-out both;
+}
+
+.status-header {
+  margin-bottom: 1.75rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.status-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 2.8rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.status-panel {
+  padding: 1.5rem 0 0.5rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.status-panel:last-child {
+  border-bottom: 0;
+}
+
+.status-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1rem 1.25rem;
+}
+
+.status-label {
+  display: block;
+  margin-bottom: 0.25rem;
+  color: var(--accent-soft);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.status-value {
+  margin: 0;
+  font-size: 0.98rem;
+  line-height: 1.35;
+}
+
+.status-success {
+  color: var(--accent);
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.status-partial {
+  color: #8a6a2f;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.status-failed,
+.status-running {
+  color: #8a2f2f;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.status-subtitle {
+  margin: 1.35rem 0 0.65rem;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.status-failures ul,
+.artifact-list,
+.step-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.status-failures li {
+  margin: 0.35rem 0;
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+
+.step-list {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.step-list li {
+  display: grid;
+  grid-template-columns: 5.5rem 1fr;
+  gap: 0.25rem 0.75rem;
+  align-items: baseline;
+  padding: 0.45rem 0;
+  border-top: 1px solid var(--line);
+  font-size: 0.92rem;
+}
+
+.step-badge {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.step-ok {
+  color: var(--accent);
+}
+
+.step-failed {
+  color: #8a2f2f;
+}
+
+.step-skipped {
+  color: var(--ink-soft);
+}
+
+.step-id {
+  font-weight: 500;
+}
+
+.step-detail {
+  grid-column: 2;
+  color: var(--ink-soft);
+  font-size: 0.86rem;
+  line-height: 1.4;
+}
+
+.status-note {
+  margin: -0.35rem 0 1rem;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+}
+
+.artifact-list {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.artifact-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.55rem 0;
+  border-top: 1px solid var(--line);
+  font-size: 0.95rem;
+}
+
+.artifact-list time {
+  color: var(--ink-soft);
+  font-variant-numeric: tabular-nums;
+}
+
 @media (max-width: 640px) {
   .page {
     width: min(100% - 1.5rem, 920px);
@@ -304,12 +480,22 @@ a {
   .brief-link {
     padding: 0.95rem 0;
   }
+
+  .step-list li {
+    grid-template-columns: 1fr;
+  }
+
+  .step-detail {
+    grid-column: 1;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .hero,
   .brief-section,
   .page-detail,
+  .page-status,
+  .status-link-row,
   .brief-link {
     animation: none;
     transition: none;
