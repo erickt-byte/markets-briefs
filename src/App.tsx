@@ -4,7 +4,7 @@ import { BriefList } from './pages/BriefList'
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/markets-briefs">
       <div className="app-shell">
         <Routes>
           <Route path="/" element={<BriefList />} />
