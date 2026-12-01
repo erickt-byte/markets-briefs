@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-01",
+  "updatedAt": "2026-12-01T16:13:43+01:00",
+  "timezone": "Europe/Luxembourg",
+  "items": [
+    {
+      "id": "cat-ev-hicp",
+      "title": "Euro area flash HICP (Nov)",
+      "when": "2026-12-01 11:00 CET",
+      "status": "out",
+      "whyItMatters": "First clear monthly deceleration after October’s multi-year high; still above ECB 2% target.",
+      "evidenceIds": [
+        "ev-hicp"
+      ],
+      "figures": [
+        "3.7%",
+        "3.7%",
+        "2.4%",
+        "4.0%",
+        "2.6%"
+      ]
+    },
+    {
+      "id": "cat-ev-ism",
+      "title": "US ISM Manufacturing (Nov)",
+      "when": "2026-12-01 16:00 CET",
+      "status": "scheduled",
+      "whyItMatters": "Growth still expanding; Prices Paid is the inflation tell into the Fed week.",
+      "evidenceIds": [
+        "ev-ism"
+      ],
+      "figures": [
+        "55.0",
+        "55.0",
+        "55.5"
+      ]
+    },
+    {
+      "id": "cat-ev-jolts",
+      "title": "US JOLTS job openings (Oct)",
+      "when": "2026-12-01 16:00 CET",
+      "status": "scheduled",
+      "whyItMatters": "Labor demand softener (or not) ahead of Friday NFP.",
+      "evidenceIds": [
+        "ev-jolts"
+      ],
+      "figures": [
+        "7.45m",
+        "7.45m",
+        "7.523m"
+      ]
+    },
+    {
+      "id": "cat-ev-fomc",
+      "title": "FOMC decision (9 Dec)",
+      "when": "2026-12-09 ~20:00 CET",
+      "status": "scheduled",
+      "whyItMatters": "Policy meeting with SEPs / press conference; near-term rate path anchor.",
+      "evidenceIds": [
+        "ev-fomc"
+      ],
+      "figures": []
+    }
+  ],
+  "unverifiedNotes": []
+}

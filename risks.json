@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-01",
+  "updatedAt": "2026-12-01T16:13:43+01:00",
+  "timezone": "Europe/Luxembourg",
+  "items": [
+    {
+      "id": "risk-ev-hormuz",
+      "title": "Strait of Hormuz tanker / mine reports",
+      "severity": "high",
+      "summary": "Geopolitical disruption risk in a key oil transit chokepoint; treat headlines as unconfirmed operational detail unless official.",
+      "evidenceIds": [
+        "ev-hormuz"
+      ],
+      "mentionedInBrief": true
+    },
+    {
+      "id": "risk-ev-export-controls",
+      "title": "Advanced chip export-control / China compliance probe",
+      "severity": "medium",
+      "summary": "Policy and compliance overhang for AI semis; legislative measures discussed as negotiating / not yet law where marked as such in the brief.",
+      "evidenceIds": [
+        "ev-export-controls"
+      ],
+      "mentionedInBrief": true
+    }
+  ],
+  "unverifiedNotes": []
+}
